@@ -1,0 +1,9 @@
+README.md
+*.mrpack
+server/
+variants/
+build.sh
+dist/
+LICENSE
+.gitignore
+.git/

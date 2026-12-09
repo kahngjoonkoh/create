@@ -1,0 +1,2 @@
+#Hide the "Create Armorer is not installed" chat warning: the gun pack is installed (tacz/Create-Armorer-v1.2.0.2-for120.zip), the mod only checks for a file name starting with "Create Armorer" with a space.
+hide_notification = true

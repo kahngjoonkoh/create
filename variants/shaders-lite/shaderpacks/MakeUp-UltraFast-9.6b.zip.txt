@@ -1,0 +1,5 @@
+# Shadowless Low, tuned for phones
+SHADOW_CASTING=false
+REFLECTION_SLIDER=1
+AO=0
+AA_TYPE=0

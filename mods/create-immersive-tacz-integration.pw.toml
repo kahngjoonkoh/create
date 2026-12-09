@@ -1,0 +1,13 @@
+name = "Create: Immersive TaCZ Integration"
+filename = "createimmersivetacz-1.7-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/X2ZdQA3m/versions/ZXscepLp/createimmersivetacz-1.7-neoforge.jar"
+hash-format = "sha512"
+hash = "2963334d80d6bdafb664073ff16fe8199e639b63f85446d4b988360d7f7aed7fd89932396bd26224f67b6a524ef2776b0374d3b9a09f2e0d4d142730af5a0b72"
+
+[update]
+[update.modrinth]
+mod-id = "X2ZdQA3m"
+version = "ZXscepLp"

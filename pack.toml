@@ -1,0 +1,13 @@
+name = "Create Aero Pack"
+author = "kahngjoonkoh"
+version = "0.3.4"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d9dfd999d38d96fcfe5c0ad51d7930aa02199f3013bcd7cb6d355edab2f74120"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

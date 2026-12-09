@@ -1,0 +1,13 @@
+name = "SableBridge"
+filename = "sablebridge-2.2.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/m2GpqIJy/versions/vYhjkS4E/sablebridge-2.2.2.jar"
+hash-format = "sha512"
+hash = "edfeb87c624debac0dd1b596315551ac16ef664cff8f2b09db26f3157e5ffe628d23d14099b92b340fcd11053334b14a53b4320e0fcf85c4e2b6379099f04d48"
+
+[update]
+[update.modrinth]
+mod-id = "m2GpqIJy"
+version = "vYhjkS4E"
