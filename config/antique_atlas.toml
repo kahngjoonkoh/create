@@ -1,0 +1,3 @@
+# Pack defaults: remember the atlas zoom and scroll position between openings.
+keepZoom = true
+keepOffset = true

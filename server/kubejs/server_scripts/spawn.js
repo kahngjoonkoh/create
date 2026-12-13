@@ -46,6 +46,9 @@ ItemEvents.rightClicked(event => {
 })
 
 LevelEvents.afterExplosion(event => {
+  // Creepers anywhere: still damage and knock back, never break blocks.
+  const src = event.exploder
+  if (src && String(src.type) === 'minecraft:creeper') { event.removeAllAffectedBlocks(); return }
   const keep = []
   event.affectedBlocks.forEach(b => { if (inZone(event.level, b.x, b.z)) keep.push(b) })
   keep.forEach(b => event.removeAffectedBlock(b))

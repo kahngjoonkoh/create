@@ -1,0 +1,13 @@
+name = "Create: Oxidation"
+filename = "createoxidized-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UPyGFGkG/versions/DwIGzdFq/createoxidized-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "d3f01a3bbaa7ef1e29c2d6242fd70115703a5c8f3a9bb6353f5f3ef96c14c56f75d7dd570f2ac2dd7e588c0da270b107b951af452e781985636bebb151d8ddc3"
+
+[update]
+[update.modrinth]
+mod-id = "UPyGFGkG"
+version = "DwIGzdFq"

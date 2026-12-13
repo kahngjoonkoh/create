@@ -1,12 +1,12 @@
 name = "Create Aero Pack"
 author = "kahngjoonkoh"
-version = "0.3.4"
+version = "0.3.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d9dfd999d38d96fcfe5c0ad51d7930aa02199f3013bcd7cb6d355edab2f74120"
+hash = "06d4226f8757d3bb193ee9a019910571f11a4d8f65215f7baa8fa178b76afb91"
 
 [versions]
 minecraft = "1.21.1"

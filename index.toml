@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/antique_atlas.toml"
+hash = "6e0aa32c0649163427a2ca2a03ca7cae20de16062fd271fc20277a687ed5f6ef"
+
+[[files]]
 file = "config/createimmersivetacz-client.toml"
 hash = "8fae1550d12da66f6124ec3e80eee46fd7b28e07e62fb3966227112c3e1d009a"
 
@@ -66,6 +70,11 @@ metafile = true
 [[files]]
 file = "mods/create-immersive-tacz-integration.pw.toml"
 hash = "26aebdd87fd2910de161de5837469e81ea775f3fcf6fed1440a0ff927a25dd76"
+metafile = true
+
+[[files]]
+file = "mods/create-oxidation.pw.toml"
+hash = "64ef59933d5a1f64cb65fbfa1e30212b1db87436d9f9309521e8002c6f1b6626"
 metafile = true
 
 [[files]]
