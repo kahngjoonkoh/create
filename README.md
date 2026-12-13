@@ -48,6 +48,7 @@ pack for normal play. Both add Sodium 0.8.13 and Iris 1.8.14-beta.1.
 | Create: Numismatics, Create: Copycats+ | both |
 | Create Big Cannons (+ Ritchie's Projectile Library), Create: Loconautics (beta: trains as Sable physics bodies) | both |
 | Create Propulsion: Simulated (thrusters, wings, platinum ore), Create: Diesel Generators (engines, oil, fuels) | both |
+| Create Crafts & Additions (electricity: alternators, motors, wires; rolling mill, liquid blaze burner), Create: Oxidation (Create copper ages like vanilla) | both |
 | Sable: Ragdolls, Ragdoll Reactions, Sable: Ragdoll Corpse | both |
 | FerriteCore, ModernFix | both |
 | SableBridge | client (Android) |
