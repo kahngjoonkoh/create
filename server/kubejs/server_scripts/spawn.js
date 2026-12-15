@@ -53,3 +53,8 @@ LevelEvents.afterExplosion(event => {
   event.affectedBlocks.forEach(b => { if (inZone(event.level, b.x, b.z)) keep.push(b) })
   keep.forEach(b => event.removeAffectedBlock(b))
 })
+
+// Shops anywhere: Create drills and saws can't break Numismatics blocks (hand-breaking is already owner/trusted only).
+ServerEvents.tags('block', event => {
+  event.add('create:non_breakable', '#numismatics:numismatics_blocks')
+})

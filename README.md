@@ -88,9 +88,11 @@ licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). I
 `server/kubejs/server_scripts/spawn.js` (server-side, no client change): a 48-block square around world spawn, plus the train station east of it (x 26..92, z -42..42), where
 non-ops can't break or place blocks, pour buckets or light fires, and explosions don't break blocks. Doors, chests,
 Bank Terminals and vendors stay usable, and PvP is unchanged. Vanilla `spawn-protection` is set to 0 because it also
-blocks using doors and shops.
+blocks using doors and shops. Anywhere in the world, Create drills and saws can't break Numismatics blocks
+(vendors, bank terminals, depositors); breaking by hand is already limited to the owner and trusted players.
 
 ## Player commands
 
 `server/kubejs/server_scripts/commands.js` (server-side, no client change): every player can use `/spawn` (world spawn)
-and `/home` (on top of the bed or respawn anchor they last slept in, any dimension).
+and `/home` (on top of the bed or respawn anchor they last slept in, any dimension). PvP combat tag: hitting or being
+hit by a player tags both for 15 s; while tagged, `/spawn` and `/home` are refused and logging out kills you.
