@@ -89,3 +89,8 @@ licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). I
 non-ops can't break or place blocks, pour buckets or light fires, and explosions don't break blocks. Doors, chests,
 Bank Terminals and vendors stay usable, and PvP is unchanged. Vanilla `spawn-protection` is set to 0 because it also
 blocks using doors and shops.
+
+## Player commands
+
+`server/kubejs/server_scripts/commands.js` (server-side, no client change): every player can use `/spawn` (world spawn)
+and `/home` (on top of the bed or respawn anchor they last slept in, any dimension).
